@@ -18,8 +18,8 @@ Leadership & Competitions:
 Core Stack:
 -	Machine Learning & AI: PyTorch, TensorFlow, Scikit-learn, YOLO, OpenCV, MediaPipe, LangChain, MCP, RAG, HuggingFace
 -	Data: Pandas, NumPy, SQL, Power BI, Feature Engineering
--	Programming: Python, Java, C++, PHP, SQL, HTML/CSS, Android Studio, Tailwind CSS, REST APIs, Firebase, WordPress
--	Tools & Platforms: GitHub, Linux, Docker, Tailscale, FastAPI, Kaggle, Jupyter Notebook, n8n, ESP32, MATLAB, Claude Code
+-	Programming: Python, Java, C++, PHP, SQL, HTML/CSS, Android Studio, Firebase, WordPress
+-	Tools & Platforms: GitHub, Linux, Docker, Tailscale, FastAPI, Kaggle, n8n, ESP32, MATLAB, Claude Code
 
 Fun Facts:
 - I'm a big fan of Formula 1, K-Pop and gaming
