@@ -1,9 +1,7 @@
 <!-- ───────────── HEADER ───────────── -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=James%20Khor%20Xuan%20Hao&fontSize=44&fontColor=E6EDF3&fontAlignY=36&desc=Computer%20Vision%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20LLMs&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="James Khor Xuan Hao" />
 
-I'm  <a href="https://www.linkedin.com/in/jameskhorxuanhao/">**James Khor (许轩豪)**</a>, a final-year **B.Sc. Computer Science (Artificial Intelligence)** student at **Universiti Teknikal Malaysia Melaka (UTeM)**.
-
-I like building AI that actually leaves the notebook: fine-tuning vision models, squeezing them onto edge devices and phones, and wiring them into apps people use.
+I'm  <a href="https://www.linkedin.com/in/jameskhorxuanhao/">**James Khor (许轩豪)**</a>, a final-year **B.Sc. Computer Science (Artificial Intelligence)** student at **Universiti Teknikal Malaysia Melaka (UTeM)**. I like building AI that actually leaves the notebook: fine-tuning vision models, squeezing them onto edge devices and phones, and wiring them into apps people use.
 
 ```python
 class JamesKhor:
