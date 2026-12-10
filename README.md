@@ -23,7 +23,7 @@ class JamesKhor:
 ### 🥗 NutriKidney
 **Smart diet assistant for Chronic Kidney Disease patients**
 
-- Fine-tuned **YOLO26-Nano** on 37 Malaysian food classes: **75.8% mAP@0.5**
+- Fine-tuned **YOLO26-Nano** on 37 Malaysian food classes: **77.8% mAP@0.5**
 - Geometric portion-size estimation from detection bounding boxes
 - Rule engine tracks potassium, phosphorus, sodium and protein against KDOQI thresholds → **Safe / Caution / Danger**
 - 🔧 Next up: a RAG diet assistant on Supabase pgvector
